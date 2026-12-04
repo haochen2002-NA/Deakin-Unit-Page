@@ -17,6 +17,17 @@ p {
   font-family: Arial
 }
 
+.unit-header {
+  background-color: blue;
+  text-align: right;
+}
+
+.unit-header img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
 th,
 td {
   padding: 8px;
